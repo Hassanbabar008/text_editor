@@ -1,2 +1,1 @@
-hassi this is a message
-tshat means nothing
+hi this is a file used for 	checking text editor.
