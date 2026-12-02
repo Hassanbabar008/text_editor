@@ -1,3 +1,0 @@
-hi this is a file used for 	
-checking text editor.
-
